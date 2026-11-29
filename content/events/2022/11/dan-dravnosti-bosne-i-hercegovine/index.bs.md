@@ -16,7 +16,7 @@ eventDate: 2022-11-25T19:30:00+0100
 location: Paudex
 facebook_id: '655117239386651'
 weight: 30
-image: https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/486641854_9399207156841686_1516080123773765506_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=bB3zLM1Db-0Q7kNvwGJ7sxB&_nc_oc=AdrDey4ihJccYzLa-j-3is6Dbfou1hC3CQUqYboV9nkZ2BBkrQJu-6smpD_XmGlH7yE&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ABTKTjYEAAAA&_nc_gid=vbPgqgT2nmhVt4XtX4TCUg&_nc_tpa=Q5bMBQJrJnLH6OGxL3vLZQYsw4pQ3QoR52PXg44ZyUY5tVzMKz_RCRR7W9BRicdzN3IDVe4x28tcVwvfSQ&oh=00_AQUxPvMjqJuwStVbz9cVrvGJkNdhyMupMYNxuom7wlQ2HA&oe=6B1061FD
+image: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/937109998_29310501705285603_2062869778665230892_n.avif?stp=dst-jpg_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=YJTlOlpKGg4Q7kNvwF5IESY&_nc_oc=AdpHzBqpxqoP4XaGwGYWIQ8CFsba9WpdqPSGJQyAjYMMR9G72JBYEBaxFMxJoXQsJsI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ABTKTjYEAAAA&_nc_gid=mwP7cV3n4ki8Q1vUYwnWiw&_nc_tpa=Q5bMBQL5bimM8AdCSpGXGTsqiRraVxSftRDRYzEvDrxjZT8SGyt42hLxncqcUxKn9zF5OBd5X-aJhjdCFA&oh=00_AQW47zY6sfvQ3hMlMLQeJkHoWU_8JOrjo4-jiXlFLzDG1A&oe=6B11AB2D
 ---
 
 Sve informacije ili rezervaciju moze te nazvati na broj +41 78 921 59 93 Hamed Salkic ili +41 79 622 41 88 Mirsad Muminovic.

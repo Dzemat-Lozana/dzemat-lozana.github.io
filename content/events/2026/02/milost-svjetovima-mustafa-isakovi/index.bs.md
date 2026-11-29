@@ -41,7 +41,7 @@ eventDate: 2026-02-13T19:30:00+0100
 location: Cinéma Pathé les Galeries
 facebook_id: '1254630323255424'
 weight: 30
-image: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/875942184_1442603091333619_3228815918989418037_n.avif?stp=dst-jpg_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=AFHp8QrJh2sQ7kNvwFR8Xwn&_nc_oc=AdoOCkearyU-EmaWM74T-c1Myg4FJJ7dwsdcELEFgBNTkQOM5UCMgmHi5Z3VLd3tBls&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ABTKTjYEAAAA&_nc_gid=vbPgqgT2nmhVt4XtX4TCUg&_nc_tpa=Q5bMBQLGwqNj7jZUYMynoVfAu2AuAs4g4boiVDXwDVlbY4OqzXXG_Q4Xma-wKirwYAF_O4HBm4vF8kzBnQ&oh=00_AQXfWy9Di3q6yG8h3ikglD5uLcE4Ytm4T1mfI26RWUa0yA&oe=6B107E3C
+image: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/875942184_1442603091333619_3228815918989418037_n.avif?stp=dst-jpg_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=7ZXXsq_nKnoQ7kNvwFzt93l&_nc_oc=AdrNklbwossITxBqegl-gDRbp0ztyeU7hGFQCWdUY_3h6_WwiX8WdgeQfkaUEZ7i37E&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ABTKTjYEAAAA&_nc_gid=mwP7cV3n4ki8Q1vUYwnWiw&_nc_tpa=Q5bMBQIg3uqoqkeQrfFG8mCviNk5bWIGpdb3RXd_g3-8YshadS5YJFyBAIMb6vI5gH0eQwjAHvzFBP2Xhw&oh=00_AQVJh5jYgrSqJFlJoDLlZcrD3HjPvQZOY-U1e7ld-MeMUA&oe=6B11CFBC
 ---
 
 ✨ Događaj koji ne smijete propustiti prije Ramazana aBd! ✨
