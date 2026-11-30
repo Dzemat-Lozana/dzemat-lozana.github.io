@@ -1,27 +1,27 @@
 {
-    "last_updated": "2026-11-29 10:45",
+    "last_updated": "2026-11-30 11:56",
     "sunrise": {
-        "time": "07:50"
+        "time": "07:52"
     },
     "fajr": {
-        "time": "06:07",
-        "iqama": "06:37"
+        "time": "06:08",
+        "iqama": "06:38"
     },
     "dhuhr": {
         "time": "12:27",
         "iqama": "12:32"
     },
     "asr": {
-        "time": "14:32",
-        "iqama": "14:37"
+        "time": "14:31",
+        "iqama": "14:36"
     },
     "maghrib": {
-        "time": "16:54",
-        "iqama": "16:57"
+        "time": "16:53",
+        "iqama": "16:56"
     },
     "isha": {
-        "time": "18:24",
-        "iqama": "18:29"
+        "time": "18:23",
+        "iqama": "18:28"
     },
     "jumua": {
         "time": "12:29"
