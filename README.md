@@ -13,8 +13,8 @@ This is the official website for the Association Bosniaque de Lausanne, built wi
 
 To work on this website locally, you need to have the following installed:
 
-- [Hugo](https://gohugo.io/getting-started/installing/) (Extended version recommended)
-- [Node.js](https://nodejs.org/) (v14 or newer)
+- [Hugo](https://gohugo.io/getting-started/installing/) extended, v0.171.0 (the version pinned as `HUGO_VERSION` in `.github/workflows/hugo.yml`)
+- [Node.js](https://nodejs.org/) (v24 LTS recommended, the version used in CI)
 - [npm](https://www.npmjs.com/) (comes with Node.js)
 
 ## Getting Started
@@ -22,8 +22,8 @@ To work on this website locally, you need to have the following installed:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/association-bosniaque-lausanne/website.git
-cd website
+git clone https://github.com/Dzemat-Lozana/dzemat-lozana.github.io.git
+cd dzemat-lozana.github.io
 ```
 
 ### Install Dependencies
@@ -35,10 +35,11 @@ npm install
 ### Run the Development Server
 
 ```bash
-npm run dev
+npm run tailwind:build
+npm run start
 ```
 
-This will start a local development server at http://localhost:1313/ with hot-reloading enabled.
+This builds the CSS once and starts a local development server at http://localhost:1313/ with hot-reloading enabled. See [Development Workflow](#development-workflow) to also rebuild the CSS automatically while you work.
 
 ## Project Structure
 
@@ -65,8 +66,7 @@ This will start a local development server at http://localhost:1313/ with hot-re
 ├── static/             # Static files (images, fonts, etc.)
 ├── config.yaml         # Hugo configuration
 ├── package.json        # Node.js dependencies and scripts
-├── tailwind.config.js  # TailwindCSS configuration
-└── postcss.config.js   # PostCSS configuration
+└── tailwind.config.js  # TailwindCSS configuration
 ```
 
 ## Multilingual Content
@@ -113,7 +113,7 @@ The GitHub Actions workflow performs the following steps:
 1. Checks out the repository code
 2. Sets up Node.js and installs dependencies
 3. Builds the TailwindCSS files
-4. Sets up Hugo (extended version)
+4. Sets up Hugo (extended version, pinned via `HUGO_VERSION`)
 5. Builds the Hugo site
 6. Deploys the built site to GitHub Pages
 

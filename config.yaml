@@ -7,8 +7,8 @@ defaultContentLanguageInSubdir: true
 
 languages:
   fr:
-    languageName: Francais
-    languageCode: fr-ch
+    label: Francais
+    locale: fr-ch
     weight: 1
     title: Association Bosniaque de Lausanne
     params:
@@ -42,8 +42,8 @@ languages:
           url: /fr/#contact
           weight: 100
   bs:
-    languageName: Bosanski
-    languageCode: bs-ba
+    label: Bosanski
+    locale: bs-ba
     weight: 2
     title: Udruženje Bošnjaka Lozane
     params:
