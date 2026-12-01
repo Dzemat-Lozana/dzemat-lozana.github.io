@@ -1,3 +1,5 @@
+import typography from '@tailwindcss/typography';
+
 /** @type {import('tailwindcss').Config} */
 export const content = [
   './layouts/**/*.html',
@@ -127,5 +129,5 @@ export const theme = {
   },
 };
 export const plugins = [
-  require('@tailwindcss/typography'),
+  typography,
 ];

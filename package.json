@@ -1,19 +1,26 @@
 {
   "name": "association-bosniaque-lausanne",
   "version": "1.0.0",
-  "main": "index.js",
+  "private": true,
+  "type": "module",
   "scripts": {
     "build": "hugo --gc --minify",
     "start": "hugo server --disableFastRender",
-    "tailwind:build": "npx @tailwindcss/cli -i ./assets/css/main.css -o ./assets/css/output.css --minify"
+    "tailwind:build": "tailwindcss -i ./assets/css/main.css -o ./assets/css/output.css --minify",
+    "tailwind:watch": "tailwindcss -i ./assets/css/main.css -o ./assets/css/output.css --watch"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "description": "Official website for the Association Bosniaque de Lausanne",
   "devDependencies": {
-    "@tailwindcss/typography": "^0.5.16",
-    "autoprefixer": "^10.4.21",
-    "tailwindcss": "^4.1.4"
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/typography": "^0.5.20",
+    "tailwindcss": "^4.3.5"
+  },
+  "overrides": {
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "^6.1.5"
+    }
   }
 }
