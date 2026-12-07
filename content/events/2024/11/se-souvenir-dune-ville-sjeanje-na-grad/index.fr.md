@@ -45,7 +45,7 @@ eventDate: 2024-11-25T20:30:00+0100
 location: Le Cinématographe
 facebook_id: '536978469287161'
 weight: 30
-image: https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/897510944_1424897596480951_2696342698389336343_n.avif?stp=dst-jpg_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=D64W7a24LeEQ7kNvwGXMcGt&_nc_oc=AdqQrYQ7CJ67Nw4gDz3tt-WxHau6D5V8sY2ylOCyJEIe_RaN1o9Z5bnFwkUJZPslMes&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ABTKTjYEAAAA&_nc_gid=-j8IPfg_nEzNwKeuPHWh0Q&_nc_tpa=Q5bMBQJAoZZOPxzzXPm3LwGBID9GkuSFxjaac7JKNJQYy-oC8pGtinXFSU7PA5eZhbI_cfhWIaKTGpvmlw&oh=00_AQXEsxS8FT6-mhXqyVMvbmGcobDEBgHyug2quGEjz5ISYA&oe=6B1AE726
+image: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/897510944_1424897596480951_2696342698389336343_n.avif?stp=dst-jpg_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=D64W7a24LeEQ7kNvwEEzSXt&_nc_oc=AdqPpObgECGtp_XLxoAFxCzv0WIiXNsHQspQ8WXe_zggFr7xaMwIiLhk4V3w-JkJzbo&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ABTKTjYEAAAA&_nc_gid=qRzr8KkoskySYcu0c7-8Ow&_nc_tpa=Q5bMBQJdFiWtkptOEl8naj6mrbpEdTNHX2VI61--KyU6DTYPGrSU9DzARi2vo3_ujexLq3OuDufThPrm5g&oh=00_AQXKkzNSoOLzvUDGJaxCCj2eBGe7sLxOpHycEln8qMZTEA&oe=6B1C70E6
 ---
 
 Pridružite nam se u proslavi Dana državnosti Bosne i Hercegovine  povodom projekcije filma Jean-Gabriela Périota "Sjećanje na grad".
