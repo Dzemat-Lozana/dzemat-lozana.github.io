@@ -22,7 +22,7 @@ eventDate: 2025-09-27T19:00:00+0200
 location: Champs-Courbes 24, 1024 Ecublens, Switzerland
 facebook_id: '950941150568873'
 weight: 30
-image: https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/885054052_1444812627779332_4742489980804413859_n.avif?stp=dst-jpg_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=l8E_jZq0cR8Q7kNvwGt_704&_nc_oc=Adq-ywLeY0EuS93kXsZpZjOJr-umWjH-AgMN5DWdSEZMG4dgfnSdFysFgKAqcCDyNBU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ABTKTjYEAAAA&_nc_gid=3HfSfutUXHmbOOi7bH5ZxQ&_nc_tpa=Q5bMBQIK-QtBWoer3D1coyKnAlSpS3QOVo3gMHCa6Y3mvkSA0n-McJPPZ4idT72w8wzquRD_BmKllpEmaQ&oh=00_AQXPfXiyfcKaUMmiczzmeg3nI3Sbt0ONrPIjOoiTEhFxYg&oe=6B1DD804
+image: https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/885054052_1444812627779332_4742489980804413859_n.avif?stp=dst-jpg_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=6G7h0F8j2J0Q7kNvwGy1d0k&_nc_oc=AdocxybRe9CGOKylwXQIeQZzP6MqjpsH2zjj7Kf80YqcWT_FHMTZWOQCt1NXfEQvBRs&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ABTKTjYEAAAA&_nc_gid=YrQJplTXv17E2EhRTOfKFA&_nc_tpa=Q5bMBQIHBrk_aCR9Lixq5L6W0EUrN00Avb6TcganTiu_U6D4QDC7ZrA02NglXOPw11Y7e8fy82T4SfH7-A&oh=00_AQVqlRWGWA5aORVhom6JNLz8ypsUU1bX0_QlkiVxG2CGIg&oe=6B1F2984
 ---
 
 Udruženje mladih Dzemata Lozana druzenje za mlade !

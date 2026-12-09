@@ -16,7 +16,7 @@ eventDate: 2023-03-04T19:00:00+0100
 location: Džemat Lozana - Association Bosniaque de Lausanne
 facebook_id: '928244301541147'
 weight: 30
-image: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/899487172_1450796910514237_7445222408611275236_n.avif?stp=dst-jpg_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=zGWh7R8iyIsQ7kNvwHM-kZT&_nc_oc=AdrsNmnSi_ARekd09rI3vGn20H_9KcqQtfv13E6Tqw6KbwLclLWOFd6GiFDVCu912Fs&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ABTKTjYEAAAA&_nc_gid=3HfSfutUXHmbOOi7bH5ZxQ&_nc_tpa=Q5bMBQJm5XGoAAhH9fMI4Z0rST4mVUyImW1rMKlwWOUWPKcgYlP3do0AIZ5pP03oykfdNiWTjadzChp9rA&oh=00_AQW7_dLcLSvYOamvWo9p_QgKcKxd5owGGewUw1TpUW6uNw&oe=6B1DB861
+image: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/899487172_1450796910514237_7445222408611275236_n.avif?stp=dst-jpg_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=z1KgaxSUCHQQ7kNvwFzP-_D&_nc_oc=Adr35xi9eU5x9iZnXbfn778f8Yq-B6QSG9dNs4Pc0v9kwN7_Sxb5xaJP6RhldsVMu9c&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ABTKTjYEAAAA&_nc_gid=YrQJplTXv17E2EhRTOfKFA&_nc_tpa=Q5bMBQL0M8fQWooxHxIutc3pXgPYN2_mZlz2IiQx_PFabei2_ClaxnxSxNBAtJdCkwnwLX3d4PZzoneE8A&oh=00_AQX7qx8fx4zZHP9x06YWrx5Zbcfq3HpbZgI3V5F-Mqxk2A&oe=6B1F4221
 ---
 
 Čast nam je pozvati Vas na svečanu manifestaciju povodom Dana nezavisnosti Bosne i Hercegovine, koja će se održati u Subotu, 4. Marta, u 19:00 sati, u prostorijama našeg Džemata Lozana s našim uvaženim gostom Prof. Enver Imamović.
