@@ -10,7 +10,7 @@ eventDate: 2023-04-01T20:00:00+0200
 location: Džemat Lozana - Association Bosniaque de Lausanne
 facebook_id: '237150915441087'
 weight: 30
-image: https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/897439938_1450573103869951_279873705254210984_n.avif?stp=dst-jpg_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=M7eMG9EpZyMQ7kNvwFdYUmc&_nc_oc=AdrpBKfMFp6q3am5KxevlRcpHnbAz4poTvFWHgL98ezAsew_FcTbmU1wawSxzGeoMQQ&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ABTKTjYEAAAA&_nc_gid=m1_xUtNnZ1GvM6TlOf1ETw&_nc_tpa=Q5bMBQJRBFAWuPancfZ0M2TwouLsd29ERjVcNdxAXbI_PcORR5czgYJ4QuLcmyhu56OiYBCVurFEC_nxKg&oh=00_AQXTtW3q0RSdduu-lEB-w3ucfheIN0TNMIqhkIroUtcLYg&oe=6B20B685
+image: https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/897439938_1450573103869951_279873705254210984_n.avif?stp=dst-jpg_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=M7eMG9EpZyMQ7kNvwF4zICH&_nc_oc=AdraAW7V-DSOt0Ka1TfYyrrph7_S3PAZu_nAywdl_GoFATffR4iJoZ-n-EahgxPVSWo&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ABTKTjYEAAAA&_nc_gid=WoB5ml0aP26by2mce520Rw&_nc_tpa=Q5bMBQJkMZ7YGdSihbD50xMqZ3jianX8mwSA6t56yl3MuFxtrPn6p6MNz9jndFousdEx3ssE6vzBBtGhDQ&oh=00_AQVVZOhQtvwi3KPUKfRX3fYv_AGl4SEZkdttBxxPp_kvJg&oe=6B220805
 endDate: 2023-04-01T23:30:00+0200
 ---
 
