@@ -1,29 +1,4 @@
 {
-    "last_updated": "2026-12-10 17:17",
-    "sunrise": {
-        "time": "08:03"
-    },
-    "fajr": {
-        "time": "06:18",
-        "iqama": "06:48"
-    },
-    "dhuhr": {
-        "time": "12:31",
-        "iqama": "12:36"
-    },
-    "asr": {
-        "time": "14:29",
-        "iqama": "14:34"
-    },
-    "maghrib": {
-        "time": "16:50",
-        "iqama": "16:53"
-    },
-    "isha": {
-        "time": "18:20",
-        "iqama": "18:25"
-    },
-    "jumua": {
-        "time": "12:32"
-    }
+    "error": "Failed to extract prayer times",
+    "last_updated": "2026-12-11 18:31"
 }
