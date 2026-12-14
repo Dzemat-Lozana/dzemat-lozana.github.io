@@ -15,7 +15,7 @@ eventDate: 2023-11-18T19:00:00+0100
 location: Salle Polyvalente, Route d’Echallens 19, 1041 Poliez-Pittet
 facebook_id: '1330476484506898'
 weight: 30
-image: https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/890322824_1449426490651279_5840047399371168093_n.avif?stp=dst-jpg_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=661ARlCugewQ7kNvwH3ApJJ&_nc_oc=AdpeJmwJj3f8pjHykIKsNzb91dSgIeSziEQMa9JLxFk3Jt_gcgvQlJDODKRn7_KFZUA&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ABTKTjYEAAAA&_nc_gid=a3K2p3awpAW8N5jQmc-c1g&_nc_tpa=Q5bMBQKAq14Bc-EBXhx-NgW6q05Cd_sjHiffDlvl-nNecAU63T5BL8fLT1rIIN5UEaCTA-Ce9X_hbBjxCg&oh=00_AQXF3_14NR3t9sDAg0X3x2-mmcibZMxINSLngoTBTQTBPg&oe=6B248F30
+image: https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/890322824_1449426490651279_5840047399371168093_n.avif?stp=dst-jpg_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=Y1or-6B5OwUQ7kNvwG2Frxi&_nc_oc=Adq-LMdaRaIoqdd2TVMwmz6_lW3L7ESMZ3erdM1o6HY_8ddsSSvaqx7ArwJZy-clPDM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ABTKTjYEAAAA&_nc_gid=ro7X6GTCoEYPDFOeJCCd6Q&_nc_tpa=Q5bMBQJGQn_ithZkEl6HRnoe_ornbA4SOucdZTTOZrI3HSNouseQd1d8TKvpoVqj2yXbpJlPeFEPM3pSgg&oh=00_AQXJhLoGr2ClgRHCOcpQxxWNrJAp7Ni0sJmFGZX6prWpng&oe=6B25E0B0
 ---
 
 Salle Polyvalente
