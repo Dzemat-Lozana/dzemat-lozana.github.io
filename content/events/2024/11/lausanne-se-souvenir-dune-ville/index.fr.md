@@ -13,7 +13,7 @@ eventDate: 2024-11-25T20:30:00+0100
 location: Le Cinématographe
 facebook_id: '1169288944157981'
 weight: 30
-image: https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/904866646_1168394242536543_3006146483770369023_n.avif?stp=dst-jpg_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=KIZASDnv3pwQ7kNvwFoqks-&_nc_oc=Adp-m6vR3M-GYL5xlQQdzP-ChVsGmfJ8KcjLt2FaTNzcLNrnNlU6Zc1cTj49gybye7w&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ABTKTjYEAAAA&_nc_gid=zvmEdix1HZqklTvEhtI9Pg&_nc_tpa=Q5bMBQI14qmq4F6ClgBpBwOAxSAkMVE17l9io0JfyL9U1nrY3FNnItOhwctxXnPvkN0ihF0mwTgccDko1w&oh=00_AQXR4ua4bkBGhNH_nrl2vxzfFKW9sz5vXtb6pILyWxm6wA&oe=6B285B78
+image: https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/904866646_1168394242536543_3006146483770369023_n.avif?stp=dst-jpg_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=KIZASDnv3pwQ7kNvwGFhYgF&_nc_oc=AdpnIkHZfMxZqOmNFCj43A30KLirN9BRPhD5oj5WrklOvPDWw7mhX1c4IUkCkGp2-8w&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=ABTKTjYEAAAA&_nc_gid=HQlI98x7Jsn2s-hE05FVkA&_nc_tpa=Q5bMBQLgnM3Ghkc20rqbJm9WsOtl9UhNrOAP_-vP5RU7NtxSvqNsMUSwbm6fqHNoB7O-rHnrqCQ4QCQuuQ&oh=00_AQXwItKO5Qxw_PycdO9K8_JzJteZAMC7ga2dje_xpu7TnA&oe=6B2974B8
 endDate: 2024-11-25T23:00:00+0100
 ---
 

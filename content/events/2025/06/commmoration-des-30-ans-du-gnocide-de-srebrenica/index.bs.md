@@ -80,7 +80,7 @@ eventDate: 2025-06-21T06:00:00+0200
 location: Maison du peuple
 facebook_id: '747199404330076'
 weight: 30
-image: https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/891929290_1445977977662797_2797955409438878798_n.avif?stp=dst-jpg_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=hdcQSI6Q6CgQ7kNvwE5mOp1&_nc_oc=AdpNDZaMi_Lb7esDqK7sRpfmSE_eAL0mgg-_AVScM50AvxhNHrQiINWVy6-n1dWi_HU&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ABTKTjYEAAAA&_nc_gid=zvmEdix1HZqklTvEhtI9Pg&_nc_tpa=Q5bMBQIOLM4CxGZd2kQ94-WUmWs0dbrQekC6gRt4gCALABrq5nF56qJ0OXHHqKZiN_Cv8Tr24-1AAa7jdw&oh=00_AQVXJ1GVkOiGrMUe-chdPCzvAkk0LlDtYtOlXRvBX0AKBQ&oe=6B287A44
+image: https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/891929290_1445977977662797_2797955409438878798_n.avif?stp=dst-jpg_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=hdcQSI6Q6CgQ7kNvwHjtoX_&_nc_oc=AdrM4AtI3bL_QW6g7dRbV_4SKloT-zUBuQnfYlgI5hNsDHEOsY-K0544RpC08Rh6UoM&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=ABTKTjYEAAAA&_nc_gid=HQlI98x7Jsn2s-hE05FVkA&_nc_tpa=Q5bMBQKUtEeMmjC6AZHEvCOltrnjzd9LANAYH11PPNiYGetOSWuLUY1PJfKFy1PiI65q7qLSZ4W1GSPsYg&oh=00_AQXxMLcpSXSjXOiVf9Bd4g5LUuB5cRzONiGL0om-WqO7Xg&oe=6B295B44
 ---
 
 🕊️ 𝐂𝐎𝐌𝐌𝐄́𝐌𝐎𝐑𝐀𝐓𝐈𝐎𝐍 𝐃𝐄𝐒 𝟑𝟎 𝐀𝐍𝐒 𝐃𝐔 𝐆𝐄́𝐍𝐎𝐂𝐈𝐃𝐄 𝐃𝐄 𝐒𝐑𝐄𝐁𝐑𝐄𝐍𝐈𝐂𝐀 🕊️
