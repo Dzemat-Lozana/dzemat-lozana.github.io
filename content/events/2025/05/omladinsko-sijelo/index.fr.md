@@ -8,7 +8,7 @@ eventDate: 2025-05-10T20:00:00+0200
 location: Champs-Courbes 24, ‏إيكوبلينس‏، ‏سويسرا‏
 facebook_id: '543664342124666'
 weight: 30
-image: https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/890585010_1446389880954940_5767337886566875702_n.avif?stp=dst-jpg_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=DstCNdFJdC8Q7kNvwGcA8xG&_nc_oc=AdqO9n5blmUDW9QiKMTXIxlwwoiMtALBbdqnPuUZvp8idkifX-spfLXL_PSzJwdrJb4&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=ABTKTjYEAAAA&_nc_gid=iOwd4jcZeZXroTXGB8aP9w&_nc_tpa=Q5bMBQKtZYXt4G07iU_Fkk17HmowxjQMV8fN0QIo9SptATQUQjvRfbwwgPGqbQQ_rsJsXFz2YwIiSJMXXg&oh=00_AQUCoJk-FWkEa1o3TP5qcmpxVEQk_OsNZckTqeou2dqXBg&oe=6B2AA165
+image: https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/890585010_1446389880954940_5767337886566875702_n.avif?stp=dst-jpg_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=DstCNdFJdC8Q7kNvwHR3C2t&_nc_oc=AdoU_cc7q9T2tZFoPtps4or2drlwrALTcQbsCXe2AqqoSgdvvqYOZLfYsoc6gXzD3Pk&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ABTKTjYEAAAA&_nc_gid=eIa-32wckWRIE4X1HbPjPg&_nc_tpa=Q5bMBQJdQtuBQBPb3qhABypHlRJizCNqOHDWm6_LR5ZckE7QHghreLr62Ac21QzSph1MFMrnq6VTnUL68Q&oh=00_AQWYMZmk6u-aeX2vKnbsivjAKH3B9k5iztgFfcML7kzKWg&oe=6B2BF2E5
 ---
 
 Ovaj događaj je prilika da se okupimo, i rastemo zajedno. Radujemo se što ćemo provesti ovo vrijeme u zajedničkom duhu .”
