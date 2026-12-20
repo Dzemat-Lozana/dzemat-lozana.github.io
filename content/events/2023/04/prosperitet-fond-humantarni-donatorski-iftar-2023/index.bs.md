@@ -19,7 +19,7 @@ eventDate: 2023-04-08T20:00:00+0200
 location: Džemat Lozana - Association Bosniaque de Lausanne
 facebook_id: '224742946887049'
 weight: 30
-image: https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/897087460_1450570350536893_3061839143157273889_n.avif?stp=dst-jpg_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=yI4w0ouvGDEQ7kNvwEfQn_f&_nc_oc=AdqES9Uz7x3Q5HbJbI0MtxJTg2eMW5cUhFlw9uaN1I8ynFdygASDFNpQtTOsm6fd_Sk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ABTKTjYEAAAA&_nc_gid=eIa-32wckWRIE4X1HbPjPg&_nc_tpa=Q5bMBQKXICL7KkYfJGyv7KBsJ7cO-pX6aKFxGfNCSAdIBjBVjIEv_6rlK6N8MChg2YARTCy6Qn-uCR6DUw&oh=00_AQXl8AxA-8aSpwVD8Uw22gIx81V8dUDbr3IfPNjHBd9u8g&oe=6B2BF01F
+image: https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/897087460_1450570350536893_3061839143157273889_n.avif?stp=dst-jpg_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=yI4w0ouvGDEQ7kNvwEHgR-P&_nc_oc=Adq_kyMMSZHcYjZgq2_WzT2uANsr79o6aO5NsjwEpLz10ydu9b_Q8SibISWP98DMuUY&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ABTKTjYEAAAA&_nc_gid=DTkFBWQwwbDqAtWT2eV05Q&_nc_tpa=Q5bMBQJNuX527MMvHEqE02LwvnFq9naGiuOmHDq2ORA8OFROGpPBoYN5QKI5kCvSvlEa_GtSfma9aJKntw&oh=00_AQXasSrg7j_8yAm9UXWNrPCmzs1IvNAVmVbZtg5v7FdeEg&oe=6B2D419F
 ---
 
 Prosperitet Fond u skladu sa Džematom organizuje u prostorijama Džemata Lozana, aBd u Subotu 8og. Aprila 2023 godine, humantarni donatorski Iftar.
