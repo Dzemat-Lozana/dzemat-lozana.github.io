@@ -35,7 +35,7 @@ eventDate: 2025-05-11T17:30:00+0200
 location: Džemat Lozana - Association Bosniaque de Lausanne
 facebook_id: '462409180263788'
 weight: 30
-image: https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/891868934_1446389910954937_2395920825112412450_n.avif?stp=dst-jpg_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=o2pHAovVt5gQ7kNvwGi0PiC&_nc_oc=AdphKic53ilTtCPr_epwLUynGrK5DNThiDTej6P4NTZ9f8gafQfPcV8jmQTmGaIctxs&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ABTKTjYEAAAA&_nc_gid=DTkFBWQwwbDqAtWT2eV05Q&_nc_tpa=Q5bMBQLcxZlz5hoEqqcUdkXLKsT_idivvQj8kXQ1p1OQSbLySqkMktftLNoRoJR8gMn4TINmJhaa97ct1Q&oh=00_AQXKkZ26JnndAWsVjtqDo0dMEdzrFa6F2A8kk1zRV-fkVg&oe=6B2D534D
+image: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/891868934_1446389910954937_2395920825112412450_n.avif?stp=dst-jpg_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=o2pHAovVt5gQ7kNvwGgcany&_nc_oc=Adqumga5s0gk7n7l-bLq15kFB8VujrGNXrDYNpmxQc_7A5zmRsi1Rng5NFNJ4gFiybo&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ABTKTjYEAAAA&_nc_gid=lGQRahIxefcLCETHw2pRNg&_nc_tpa=Q5bMBQJsa2pRvwm-HYgERqreO3L7uiBeIetoXm-lSLJ2C8UhwKS26YVFVmn5L-jHhZyaot_jz21-yGMe-w&oh=00_AQXcnYmdWKOWcT4YHfu4PS1L233-9ZZn3pfJaCO0592rzw&oe=6B2EA4CD
 ---
 
 Poštovani džematlije i dragi prijatelji,
