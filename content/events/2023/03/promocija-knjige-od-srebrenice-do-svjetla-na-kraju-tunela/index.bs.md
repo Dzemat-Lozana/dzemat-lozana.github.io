@@ -15,7 +15,7 @@ eventDate: 2023-03-25T05:30:00+0100
 location: Džemat Lozana - Association Bosniaque de Lausanne
 facebook_id: '1334994127064384'
 weight: 30
-image: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/897154796_1450749333852328_7690923509290703051_n.avif?stp=dst-jpg_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=rP8AMWWwUBAQ7kNvwEP9b_A&_nc_oc=Adr8coJ3ZnaXAYvbDpyYHPmuVUmt7b7I-13kwXKhFFGmT6B_lli_y0cX9YFzgCMI7nY&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ABTKTjYEAAAA&_nc_gid=a9cAujQLq3pLvjjHI2AWhA&_nc_tpa=Q5bMBQIjK9VEZsgusvF_ezHtcC8VCVAvkDvOXzkbc7ayqLuz4APf4FRsZYJl8Fc0rzSaGvTwFX62yjOcrA&oh=00_AQVJhTRjJD5tOmWKM4gFMCvo6GPHyjunwgONb4IyGqazvA&oe=6B3151B3
+image: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/897154796_1450749333852328_7690923509290703051_n.avif?stp=dst-jpg_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=-vXIZO_0n2QQ7kNvwFvWC78&_nc_oc=Adqzu_Ho9oc8cjxUSjfoH2jweHiHveRMhMN5fxRZeb2kKvNqbk2wVxldp8wR5C3jqqs&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ABTKTjYEAAAA&_nc_gid=5pf7djBBECqMbCq86NC99w&_nc_tpa=Q5bMBQJfaXZ-rE0jImd5OUzJ9pXpHnsJNtkyEHuBt74NxhqK5ViVrqNiKqPv20ae2B33ubc8j6-j4YCcoQ&oh=00_AQUPyOo_roHSZlP5Pm8plsIeUyNZsnikN6H8uiMbuWiRSw&oe=6B32A333
 endDate: 2023-03-25T18:30:00+0100
 ---
 
