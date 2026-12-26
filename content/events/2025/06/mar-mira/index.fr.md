@@ -7,7 +7,7 @@ eventDate: 2025-06-15T09:00:00+0200
 location: Rue Chasseral 3 2053 Cernier
 facebook_id: '1403473444164976'
 weight: 30
-image: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/890434449_1446383320955596_6372217610154448249_n.avif?stp=dst-jpg_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=Wv24V0VWRGEQ7kNvwEc4ua6&_nc_oc=AdrAvN-7ONQ5gFrXBCYDMGfZNHfQ25U7V8mFWjutdhe2dcc3YmI5n4d4SrgQ-SVF8Ds&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ABTKTjYEAAAA&_nc_gid=lbslTxJEESb4JllwTSmgZw&_nc_tpa=Q5bMBQL6ZpbhWprZGZFQPmTVXIM4OFTYLlsLHaPv-Il26lAltDU_tB51YpC3Pu83DaCBpuwErHoCyoK6bA&oh=00_AQWmK4HhXDp_aYi_zOaxrcLtVVqYrg_d0HB2wXR9rA5BJg&oe=6B33F584
+image: https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/890434449_1446383320955596_6372217610154448249_n.avif?stp=dst-jpg_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=IvE2bLcO9BMQ7kNvwHgScxJ&_nc_oc=Adq2TF2SpXgcsIBF9p5_j-eSdEKGDAmR-fAnLJpR9SyjSjOsbXZ9SM2qLERzvd6S5J8&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ABTKTjYEAAAA&_nc_gid=yH0PTcp2D3GOEy63MMDIIQ&_nc_tpa=Q5bMBQLDUmPBLIpBTQjL77_ASTQ3frPED3AAhaQs0MoNrkLM-tVO8ECOTf4Oep7ugTDTB43BG3cei3Jpxw&oh=00_AQVuqnHNZK_YBMlXb7KW1r1H5FVqhjPqMqLHEVao6m_ONg&oe=6B354704
 ---
 
 Komemorativni mars sjecanja na genocid u Srebrenici.
