@@ -23,7 +23,7 @@ eventDate: 2025-05-11T09:00:00+0200
 location: Refuge de Montassé
 facebook_id: '1193996425719456'
 weight: 30
-image: https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/891920460_1446389897621605_1639769763678252651_n.avif?stp=dst-jpg_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=RRMCeKdl0sEQ7kNvwG-VR4F&_nc_oc=AdpX1MUalBmz0hE-AqGbloxPY7Y_3VwVgKqzn7yOxOsGE3jP4M_rBl93WYG_6BPo6WE&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ABTKTjYEAAAA&_nc_gid=yH0PTcp2D3GOEy63MMDIIQ&_nc_tpa=Q5bMBQIHmHr3XJpB_p_xMMsu1YnFgrFz6LmbyzamU25F4g-0ZI-WVHD60PIUYluVLYjCiVvY0sL2wpYBMQ&oh=00_AQUKT2GCUdNTfkHtEKudz1h7HCXnYqXoCeDWC4UNBpDh4Q&oe=6B354903
+image: https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/891920460_1446389897621605_1639769763678252651_n.avif?stp=dst-jpg_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=RRMCeKdl0sEQ7kNvwELnrsq&_nc_oc=AdqKOcNXjNJjwADb-RT5WNgTM3p1CLdZq0YQdcQfUkncqZ3DqYpQrUyAYyf7Z1da9XM&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=ABTKTjYEAAAA&_nc_gid=r5ioVlyXiZ3PkVcNwwZQ7g&_nc_tpa=Q5bMBQJ_UEtI9qQryCQ91IpL3XFYJ2OxGSNnwWQ2M34wTSh679Q7D609x4J33-K1O4cp8UKasadzgmZjaw&oh=00_AQb-XUSJlSvwKuW8jP2PWorgh-GmVuMYS7eSDq_gF_WIuw&oe=6B369A83
 ---
 
 Esselamu alejkum dragi roditelji,

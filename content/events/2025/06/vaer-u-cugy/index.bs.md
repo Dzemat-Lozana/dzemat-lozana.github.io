@@ -29,7 +29,7 @@ eventDate: 2025-06-08T12:00:00+0200
 location: Stade de Cugy
 facebook_id: '691937186720591'
 weight: 30
-image: https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/494047402_999818758945390_8441447694134301818_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=DxlLTviOoLUQ7kNvwErF5gd&_nc_oc=AdouFI9BDBc5UBqKCH223NfT0zM4lSBifvZPYOMQLaNQi-R6FwCqH7ZvT0H2eaF6sgQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ABTKTjYEAAAA&_nc_gid=yH0PTcp2D3GOEy63MMDIIQ&_nc_tpa=Q5bMBQLBklEcwzkdMrXFf8p_x38etNdOy2Gbovc4VNZxHvrt8Xyl_QqIuNPl2F3DW8hlUv3RvqV5D1W7iw&oh=00_AQUfJXN_IKYklty_EYGxL_-nBDeAEa69tzj3jofG4-lppg&oe=6B3533CF
+image: https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/494047402_999818758945390_8441447694134301818_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=FH9cRQRUxbQQ7kNvwG1CAGQ&_nc_oc=AdrHa_-vgPjMtC8kDVsB-1Rc5-VWlvfWr_wmlwlI3ZU7EJ0QjmLFZMXaRp99wJS-RnY&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=ABTKTjYEAAAA&_nc_gid=r5ioVlyXiZ3PkVcNwwZQ7g&_nc_tpa=Q5bMBQJGXdmHLjjxaHxfAYeiBG1kAxQB4UaYtCE27nP5vG3HQlrDzpQex3Boz9UZYwmkgBoishZXjZs7bg&oh=00_AQZ5L-tiTPOU0BIbCTT62uyPzR01sk1oq7ds9nnUBsOflQ&oe=6B36854F
 ---
 
 🏆⚽ VAŠER U CUGY ⚽🏆

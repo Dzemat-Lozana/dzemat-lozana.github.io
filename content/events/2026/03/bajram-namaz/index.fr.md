@@ -7,7 +7,7 @@ eventDate: 2026-03-20T06:00:00+0100
 location: Champs-Courbes 24, 1024 Ecublens, Switzerland
 facebook_id: '954672737005136'
 weight: 30
-image: https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/653174570_1246351977625399_8800639457865185001_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=cgpNej3DDN8Q7kNvwHZZy3d&_nc_oc=AdqCjKvB2optO5ZkXnZpa7rD_UV9SD8KZFHoKqj0VDhL7UnqYFZyQpC8OZiORFVUs0A&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ABTKTjYEAAAA&_nc_gid=yH0PTcp2D3GOEy63MMDIIQ&_nc_tpa=Q5bMBQLtK_QqXHeBY7arBJD3NG1fyFZ_-_xnWH1QqztkW3cFd77OO56flLgMUIaEtOcelVKkWio03Ib2sA&oh=00_AQWjOmiYuLC8lZG7KwhLkPEeTp9UMMC8n4gT8rOqy36oeg&oe=6B354E12
+image: https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/653174570_1246351977625399_8800639457865185001_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=cgpNej3DDN8Q7kNvwH_ZcdP&_nc_oc=Adpjhv-p3NPtqHraAUIER-r7YhJnjTBu03Cshgwcvbx1Ldy-iaStr2KQDRH_ahs6ob4&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=ABTKTjYEAAAA&_nc_gid=r5ioVlyXiZ3PkVcNwwZQ7g&_nc_tpa=Q5bMBQL0ZDgt1cJZjx6j0h5H5GSSSN_mTERQal3Zy2Ris_eadzjfglazaaAFQ68Sn7260IDjzcbGckJO5g&oh=00_AQYV05ctsYL58bIqT6E7B6VJ5MREdN0rfiBfuV0eC65lig&oe=6B369F92
 ---
 
 Bujrum !

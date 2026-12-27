@@ -38,7 +38,7 @@ eventDate: 2025-11-29T07:00:00+0100
 location: Salle des spectacles, Renens
 facebook_id: '1999912897625725'
 weight: 30
-image: https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/887143694_1443668247893770_4186642616103854001_n.avif?stp=dst-jpg_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=p-yZaJ7wlisQ7kNvwEVVnN2&_nc_oc=Adqx7e2328lyMUj64Gwsj4wuVncGwT39ArGB44YISIskVDRrm6-gQMlzGPMsFIo_wdc&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=ABTKTjYEAAAA&_nc_gid=yH0PTcp2D3GOEy63MMDIIQ&_nc_tpa=Q5bMBQJoIFu0ejQ_v_pCQl9czBR4q8uz5RgDbPfLvf7tTsDRZYQih2VA1lVZTXG0gNccob9K2h2H52GSYw&oh=00_AQUn6h4WDxpjPBxd7GtUvL95rDZpidKrkmwQZ-4SPYYQPQ&oe=6B356286
+image: https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/887143694_1443668247893770_4186642616103854001_n.avif?stp=dst-jpg_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=dbre0Br51MwQ7kNvwGT-7id&_nc_oc=AdpMprF-T_cQQiZjyPmrmpc5dtoHr3hNJCD_MlhOveLUf7gChFkOrXnsJKRMI7gAx9s&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=ABTKTjYEAAAA&_nc_gid=r5ioVlyXiZ3PkVcNwwZQ7g&_nc_tpa=Q5bMBQJaGERDBmWmdYG-Xx4rMFVKvYsIobYOdZF7C8dVoG0rzqKIJSOdpKe8NLhWJTooBVEYFIoHbHsYYQ&oh=00_AQbCgXHLfUs4ky8FNUiD9pl-s8qintr8Yb4S1TrEKtrH-g&oe=6B36B406
 ---
 
 Rejoignez-nous le 29 novembre 2025 à la Salle de Spectacle de Renens pour une soirée inoubliable !
