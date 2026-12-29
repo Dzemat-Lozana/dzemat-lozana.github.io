@@ -9,7 +9,7 @@ eventDate: 2025-05-24T20:00:00+0200
 location: Champs-Courbes 24, ‏إيكوبلينس‏، ‏سويسرا‏
 facebook_id: '1181399717069140'
 weight: 30
-image: https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/886634043_1446309057629689_1700242907436641737_n.avif?stp=dst-jpg_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=mOUkHsdWmXsQ7kNvwEgbDt-&_nc_oc=Ado54FuqvHwlD_Q9OACeZwP2bLh92tqwErHVqupZzASjdoeUaC9AR38nBKpCDwX7z18&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ABTKTjYEAAAA&_nc_gid=DXgM-TafXd_iTIyD2UkQCQ&_nc_tpa=Q5bMBQIOLI-5Xuldk1l4vGS3UcweYWO8deAZyOXTvucxwhbl1y2BegMcG1FovhNTgGXGfkt3DIAdsqVg1g&oh=00_AQZTuedTE4I04uuKmW8xR-B0rB9ZSg72GxB9LP-Ja85pSA&oe=6B37E5C5
+image: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/886634043_1446309057629689_1700242907436641737_n.avif?stp=dst-jpg_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=mOUkHsdWmXsQ7kNvwFerBXi&_nc_oc=AdoKoftg2MXPrcLGheFe-TdQ8gZvzjLFuZzjOUQH9cwHLs8eic_byP2kyVX8HAaBg8M&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ABTKTjYEAAAA&_nc_gid=VL9-Xgqz0uw060MyloxwKg&_nc_tpa=Q5bMBQLhegQ-QXlQEvkrD1PAGWLXo2AlX6Uj_2TswwzEgKXV4EOnUOmDjcITXAUNz_2wmznhqPTQWO4e6w&oh=00_AQZiLn46n-9up6WiZTjXWgbCZBmujYfLW4hRUIZicTDHSg&oe=6B393745
 ---
 
 Gost: Sead Jusic
