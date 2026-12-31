@@ -8,7 +8,7 @@ eventDate: 2023-05-07T12:00:00+0200
 location: ''
 facebook_id: '1340810243143093'
 weight: 30
-image: https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/900370578_1450510473876214_8623334340877516439_n.avif?stp=dst-jpg_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=VGLsD2xkjiIQ7kNvwH5_nC-&_nc_oc=Adr93plmfNezY_LE9g3KkdTkEZAOvfwOkDPCddbMbi1pueUhUHrQNC_HUpYSmcBQ9C4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ABTKTjYEAAAA&_nc_gid=hc5iE7oHQcFRxIB1BLaeqA&_nc_tpa=Q5bMBQI8-U3Z4RIV0RcPO3_Mfw8z0TqG6QeGczTz3VK99szwDbShYjABZUFExpuSblBerrHZwMILyhlylQ&oh=00_AQYtwBrB0msNYts7vwMOUZ9Lf0AtG48Wn1fm-ltVgtrxNQ&oe=6B3A981B
+image: https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/900370578_1450510473876214_8623334340877516439_n.avif?stp=dst-jpg_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=VGLsD2xkjiIQ7kNvwFCgkum&_nc_oc=AdpEKRNNANdp3kgcvb397E4w5sEZuV74ptLlJqMgb_VfRoEQQjcjhnQvaX74nMklkVg&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ABTKTjYEAAAA&_nc_gid=nQQLroGAS2z-1UjHicMv4g&_nc_tpa=Q5bMBQLRURH8CZPK-_vdCt6AJPpmN--rwLhzW_SfDWWsCySLsjCQUFclawwSU6S2ThI549GWrC1wCR_jtw&oh=00_AQbIWdqvhD8BQBa9saLK4hSUzYpTNVcSF76ctxFnuDimvg&oe=6B3BE99B
 ---
 
 - Ćevapi

@@ -7,7 +7,7 @@ eventDate: 2022-05-14T19:00:00+0200
 location: Chemin des Champs-Courbes, 1024 Ecublens Vaud, Suisse
 facebook_id: '365920628908259'
 weight: 30
-image: https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/920827134_29314844568184650_1794267354133035727_n.avif?stp=dst-jpg_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=Qy6dHlxMxu4Q7kNvwFvRHRs&_nc_oc=Adp5f6soUR0HyhgzZVkQs2Fi0GzTEs-zVvydQp1mKweLLgXGPSbxQ3XXX3RCB4PndAk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ABTKTjYEAAAA&_nc_gid=hc5iE7oHQcFRxIB1BLaeqA&_nc_tpa=Q5bMBQLbncX5hQJ_2wYQqO1ZVpW5E6YuPb0hASoUpFfL0DO7xslYw0HisrIoDf9fJEAquwqlJEeBo6KnHQ&oh=00_AQYbnC3XwroydxSqOuZUUy9pOYWCYZw5xTFY4L5JecTwLw&oe=6B3A8DA2
+image: https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/920827134_29314844568184650_1794267354133035727_n.avif?stp=dst-jpg_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=03GIF8j1GXAQ7kNvwGdbgYD&_nc_oc=AdpbO-gwWYSGw8KkRD2n77dNsxwXlMuuum2Yd4FocjrUUq0aBXWiNCrC3eL-rC6GxFc&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ABTKTjYEAAAA&_nc_gid=nQQLroGAS2z-1UjHicMv4g&_nc_tpa=Q5bMBQJcdCg_uDeF7ukyXc9g3Xmayl_fsloP-4mJT7cQUH7AhAiUYwsAGH3c1H23swxTmpGGenls7yc75Q&oh=00_AQY4Htk4ter718jSP7v6BeZ91eFOcyZXhclXUpZe1tyyrA&oe=6B3BDF22
 ---
 
 projekcija filma "Atentat na Bosnu" uz prisustvo autora Avde Huseinovića.
