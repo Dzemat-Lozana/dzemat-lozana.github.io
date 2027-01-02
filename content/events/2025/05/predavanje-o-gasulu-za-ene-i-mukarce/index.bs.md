@@ -29,7 +29,7 @@ eventDate: 2025-05-31T05:45:00+0200
 location: Džemat Lozana - Association Bosniaque de Lausanne
 facebook_id: '1755177568738277'
 weight: 30
-image: https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/494914199_999822612278338_4903146151217973195_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=Uc_d_uBHnB4Q7kNvwHyTg9J&_nc_oc=AdqNBxJRdfoptlGsPdxuVzg8Bj1jbDduwz7tDVJvs8zwsIxIYM9N0GL4NtufplxE-T8&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ABTKTjYEAAAA&_nc_gid=z1oDOQ9r0O-bV0dJUfEFNA&_nc_tpa=Q5bMBQKf2yyYjohk28OtbO6SYa5WwfWdEVZj-Vg8TD4tEZ3ZVwP9DaiTCVaIuDiOx84C5PmFSBlOlG-pCA&oh=00_AQZWYNPPaHbYwqXu14vfzS9vPbRviw-ex6_SrGxXXJiIFw&oe=6B3D5624
+image: https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/494914199_999822612278338_4903146151217973195_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9e60e4&_nc_ohc=Uc_d_uBHnB4Q7kNvwGV86De&_nc_oc=AdrUrypeXxMK7pasEFrAfSCVt__US6dyfPtgfzQoFQzLrngwTRwgVQtF3cwJLm_An6w&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=ABTKTjYEAAAA&_nc_gid=HXtrekvgGIYbw5CdptnwUw&_nc_tpa=Q5bMBQJ6ltsBtyjnfFtJnK7B3BvwYxLabolClxXRX8jgyD_iALDG8OlqWjfFe7Ca8CUSslgv-UP7BoHwZg&oh=00_AQaEJWfNxTQ4NbejDCnXD6FCsrjhWiQaa_3xq9fi1Lzp3A&oe=6B3EA7A4
 ---
 
 Džemat Lozana vas srdačno poziva na posebno predavanje o gasulu koje će se održati u subotu, 31. maja, u 17:45h (nakon ikindija namaza).
